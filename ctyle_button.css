@@ -1,0 +1,175 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100dvw;
+    height: 100dvh;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form{
+    display: flex;
+    background-color: white;
+    border-radius: 5dvh;  
+    width: 30dvw;
+    height: 55dvh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    
+}
+
+
+.acc {
+    font-size: 3dvh;
+    font-weight: bold;
+    margin-top: 3dvh;
+}
+
+.google{
+    width: 90%;
+    height: 6dvh;
+    margin-top: 3dvh;
+    border-radius: 2dvh;
+    font-size: 2.5dvh;
+    background-color: lightgreen;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2dvh;
+    flex-direction: row;
+    position: relative;
+    border: none;
+}
+
+.googleLogo{
+    background-image: url("2058fb75442843.5c4cd14030bd5.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 8dvh;
+    width: 4.6dvh;
+    height: 4.6dvh;
+    background-color: white;
+    border-radius: 100%;
+    position: absolute;
+    left:1dvh;
+}
+
+a{
+    color: white;
+    text-decoration-line: none;
+    display: flex;
+    justify-content: center;
+}
+
+.fgmdiv{
+    margin-top: 2dvh;
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.fgm{
+    width: 12dvh;
+    height: 6.5dvh;
+    border-radius: 2dvh;
+    border-width: 0.15dvh;
+    background-repeat: no-repeat;
+    background-size: 5dvh;
+    position: relative;
+    gap: 3dvh;
+}
+
+.facebooklogo{
+    background-image: url("FB-Circle.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 9dvh;
+    width: 5dvh;
+    height: 5dvh;
+    border-radius: 100%;
+   
+}
+
+.githublogo{
+    background-image: url("8cbd2b27f0aefd141b53fb70b40d5dfde706a59b.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 9dvh;
+    width: 5dvh;
+    height: 5dvh;
+    border-radius: 100%;
+}
+
+.maillogo{
+    background-image: url("aa8b2dfcf96d70ff5ed775126bcf6369.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 9dvh;
+    width: 5dvh;
+    height: 5dvh;
+    border-radius: 100%;
+}
+
+.enterprisebutton{
+    width: 70%;    
+    height: 5dvh;
+    margin-top: 3dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0;
+}
+
+.enterprisespan{
+    font-size: 2dvh;
+}
+
+.enterprise_a{
+    color: black;
+}
+
+.privacy_policy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+    margin-top: 10dvh;
+    width: 80%;
+}
+
+.terms{
+    color: lightgreen;
+}
+
+.pp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    color: grey;
+    word-wrap:break-word;
+}
+
+.logacc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3dvh;
+    border-top: 1px solid #e3e1e1;
+    width: 100%;
+    padding-top: 2.5%;
+    color: grey;
+}
+
+.loglog{
+    color: lightgreen;
+}
+
+.churka{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
